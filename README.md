@@ -212,8 +212,8 @@ JPG and WebP are not accepted: export PNG.
 ### The build server
 
 A build server can use the same tool: for each build it takes this app, runs `tool/brand.dart` with the saved build settings of an
-app, then runs the matching `flutter build` command (the one the tool prints). The field names below are those of the original
-product's **Build app** screen; whether the Odoo addon offers that screen is not verified here, the tool does not depend on it.
+app, then runs the matching `flutter build` command (the one the tool prints). The field names below are those of the **Build app** screen
+of the AppCanvas for Odoo module (AppCanvas > Build app), which sends them to the Taqnix build server; the tool does not depend on that screen.
 Mapping of the build settings to the tool:
 
 | Build app field | `tool/brand.dart` argument |
@@ -246,9 +246,8 @@ member carts, coupon SAVE10, shipping rates, COD/bank-transfer checkout with Ide
 addresses, devices, events, content). It creates unique `@example.com` accounts and test orders on the throwaway site, so run it
 only against a throwaway Odoo database. It expects dev data (coupon SAVE10, `cod` and `bacs` enabled, a US shipping zone, a page
 `sample-page`) and three product ids that you set with `--dart-define=LIVE_SIMPLE_PRODUCT=…`, `LIVE_OTHER_PRODUCT=…` and
-`LIVE_VARIABLE_PRODUCT=…` (`product.template` ids). **Not verified:** the live tests have not been run against an Odoo site yet.
-`test/fixtures/*.json` pin the model parsing. They were captured from the test site of the original (pre-Odoo) edition and then rewritten by hand to the
-Odoo conventions (opaque attribute slugs `a1` / `v24`, Odoo-style URLs): they are not captured from an Odoo site.
+`LIVE_VARIABLE_PRODUCT=…` (`product.template` ids). **Verified once:** the 5 live tests passed on 2026-12-06 against a local Odoo dev site; they have not been run against any other Odoo setup.
+`test/fixtures/*.json` pin the model parsing. They were written by hand to the Odoo conventions (opaque attribute slugs `a1` / `v24`, Odoo-style URLs): they are not captured from an Odoo site.
 
 ## Simulator walkthroughs and screenshots
 
@@ -268,7 +267,7 @@ tool/e2e/capture.sh $UDID build/shots/offline  integration_test/offline_qa_test.
 
 Each run ends with `E2E-MISSING-COUNT:n` (targets it could not find): look at the PNGs, not only at the exit code. The
 commerce walk places guest/shopper orders and edits the test shopper's addresses on the throwaway Odoo database. The walkthroughs
-were written against the original edition's test data (product names, a category tree, a test shopper): **not verified** against Odoo data. Data lists keep
+were written against generic test data (product names, a category tree, a test shopper): **not verified** against Odoo data. Data lists keep
 their last good result on disk (`appcanvas/data_cache.json`, ≤ 2 MB, LRU) for the offline start.
 
 ## Icons (Material + Fluent)
