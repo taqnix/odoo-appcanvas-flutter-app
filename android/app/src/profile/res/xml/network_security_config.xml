@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG / PROFILE ONLY: allows plain http so the app can reach the local development store
+     (http://localhost:8071 on a device via adb reverse, http://10.0.2.2:8071 on the emulator).
+     Release builds have no such file: cleartext traffic is refused (main manifest usesCleartextTraffic=false). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>

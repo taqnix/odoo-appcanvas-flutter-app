@@ -1,0 +1,10 @@
+// White-label values of this iOS build, next to AppScheme.xcconfig:
+//   APP_DISPLAY_NAME  the name under the icon on the home screen (Info.plist CFBundleDisplayName = $(APP_DISPLAY_NAME)).
+//   APP_BUNDLE_ID     the bundle identifier of the Runner target (PRODUCT_BUNDLE_IDENTIFIER = $(APP_BUNDLE_ID)).
+// `dart run tool/brand.dart --name ... --id ...` rewrites these two lines; you can also edit them by hand. Rules: the name is
+// 1-30 characters without < > " ' & ` $ \ or control characters; the bundle id is a reverse-domain id like com.mystore.app
+// (letters, digits, hyphens and dots). The defaults below are what the project always used. It must be the id you register
+// in your Apple Developer account, and the id of the iOS app in your Firebase project when you use push notifications.
+// Unlike Android, iOS does not read the APP_NAME / APP_ID dart-defines: it takes the values from this file.
+APP_DISPLAY_NAME = Appcanvas App
+APP_BUNDLE_ID = com.taqnix.appcanvasApp

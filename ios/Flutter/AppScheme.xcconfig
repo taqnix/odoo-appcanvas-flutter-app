@@ -1,0 +1,4 @@
+// Deep-link URL scheme of this build (Info.plist CFBundleURLSchemes = $(APP_SCHEME)). White-label builds change it here
+// AND pass the same value as --dart-define=APP_SCHEME=… (Dart side) — it must also match the addon setting
+// app_scheme. Allowed characters: lowercase letters, digits, + . - (first character a letter).
+APP_SCHEME = appcanvas

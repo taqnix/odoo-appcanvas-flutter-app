@@ -1,0 +1,16 @@
+{
+ "user": {
+  "id": 2,
+  "email": "shopper@example.com",
+  "firstName": "Sam",
+  "lastName": "Shopper",
+  "displayName": "shopper",
+  "phone": "5551234567",
+  "avatar": "https://secure.gravatar.com/avatar/a85e9ca18f34935ab9b0381b25bfad2455444112b0149270fd88e3da172fe196?s=192&d=mm&r=g",
+  "role": "customer",
+  "ordersCount": 6,
+  "wishlistCount": 0,
+  "notificationsUnread": 2,
+  "loggedIn": true
+ }
+}

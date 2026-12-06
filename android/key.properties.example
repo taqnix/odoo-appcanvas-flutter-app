@@ -1,0 +1,7 @@
+# Release signing template. Copy to android/key.properties (git-ignored, never commit it) and fill in your upload key:
+#   keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+# Without android/key.properties, release builds are signed with the DEBUG key (local testing only — not uploadable).
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=upload
+storeFile=/absolute/path/to/upload-keystore.jks

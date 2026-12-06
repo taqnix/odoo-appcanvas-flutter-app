@@ -1,0 +1,3 @@
+tags:
+  # test_live/: real HTTP against the local Odoo dev site (run with `flutter test test_live`)
+  live: {}
