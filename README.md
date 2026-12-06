@@ -13,7 +13,7 @@
 | **Odoo module** | Odoo App Store: _link added after publishing_, or [Taqnix store](https://shop.taqnix.com) |
 | **What the app does** | draws the design you publish from the AppCanvas designer in Odoo: layout, theme, navigation and texts change when you press Publish, without an app-store update |
 | **Flutter / Dart** | Flutter 3.41 or newer (Dart 3.11) |
-| **Licence** | [MIT](LICENSE) |
+| **Licence** | [MIT](LICENSE). It covers this app only: the Odoo module (`taqnix_appcanvas`, with the designer) is a separate, paid product under OPL-1. Third-party packages keep their own licences (the app's "Open source licences" screen lists them). |
 
 Not verified: the app was run on the iOS simulator only, never on Android and never with a real payment gateway.
 Support and questions: open an issue on this repository.
